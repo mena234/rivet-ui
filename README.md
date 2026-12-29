@@ -2,7 +2,7 @@
 
 A reusable React component library with an interactive Storybook and a composed dashboard example. Explore individual controls, their states, and the layouts they form together.
 
-**[Open the live demo](https://storybook-library.ramzy.tech/)** · [Developer guide](DEVELOPMENT.md)
+**[Open the live demo](https://rivet-ui-library.mina299222.chatgpt.site/)** · [Developer guide](DEVELOPMENT.md)
 
 ## What you can explore
 
